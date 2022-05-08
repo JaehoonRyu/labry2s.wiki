@@ -1,0 +1,1 @@
+Welcome to the labry2s wiki!
